@@ -1,0 +1,27 @@
+{
+    "name": "online-compiler",
+    "version": "1.0.0",
+    "description": "Online compiler for Python, C++, and Java with Codeforces templates",
+    "main": "server.js",
+    "engines": {
+        "node": ">=14.0.0"
+    },
+    "scripts": {
+        "start": "node server.js",
+        "dev": "node server.js",
+        "build": "echo 'No build step required'",
+        "postinstall": "echo 'Installation complete'"
+    },
+    "keywords": [
+        "compiler",
+        "codeforces",
+        "online-ide"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "express": "^4.18.2",
+        "cors": "^2.8.5",
+        "body-parser": "^1.20.2"
+    }
+}
